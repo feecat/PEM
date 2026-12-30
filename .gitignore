@@ -1,68 +1,33 @@
-# Prerequisites
-*.d
+# Build outputs
+build/
+build-*/
+out/
+generated/
+cmake-build-*/
+**/build/
+**/managed_components/
+**/sdkconfig
+**/sdkconfig.old
 
-# Compiled Object files
-*.slo
-*.lo
+# Compiled artifacts
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
 *.lib
-
-# Executables
+*.so
+*.dll
+*.dylib
 *.exe
-*.out
-*.app
+*.pdb
 
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
-
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
-
-# Temporary files
-*.tmp
-*.log
-*.bak
-*.swp
-
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
+# Tooling & cache
+.vs/
+.vscode/
+.idea/
 .cache/
+__pycache__/
+*.pyc
+compile_commands.json
+CMakeUserPresets.json
+*.bak
+*.log

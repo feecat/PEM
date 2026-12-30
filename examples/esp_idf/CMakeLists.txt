@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22)
+get_filename_component(PEM_ROOT "${CMAKE_CURRENT_LIST_DIR}/../.." ABSOLUTE)
+set(EXTRA_COMPONENT_DIRS "${PEM_ROOT}")
+set(COMPONENTS main)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(pem_idf_smoke)
